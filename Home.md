@@ -7,6 +7,6 @@ It is mainly designed for API's, but once the project is generated you are free 
 
 ## Table of contents
 
-1. Install the CLI
-2. Create a new project
-3. Credits
+1. [Install the CLI](https://github.com/edwinvautier/go-cli/wiki/Install)
+2. [Create a new project](https://github.com/edwinvautier/go-cli/wiki/Create)
+3. [Credits](https://github.com/edwinvautier/go-cli/wiki/Credits)
