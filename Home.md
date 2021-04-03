@@ -11,4 +11,3 @@ It is mainly designed for API's, but once the project is generated you are free 
 2. [Create a new project](https://github.com/edwinvautier/go-cli/wiki/Create)
 3. [Create and install bundles](https://github.com/edwinvautier/go-cli/wiki/Bundles)
 3. [Credits](https://github.com/edwinvautier/go-cli/wiki/Credits)
-4. [Release](https://github.com/edwinvautier/go-cli/wiki/Release)
