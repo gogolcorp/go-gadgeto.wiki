@@ -22,7 +22,7 @@ export PATH=$PATH:$GOPATH/bin
 Every go project I create is located inside my `$HOME/go/src` folder, and I create a subfolder depending on the code remote adress.
 For example, the `go-gadgeto` project is hosted on my user profile on github, so the project is located inside :
 
-`$HOME/src/github.com/edwinvautier/go-cli`
+`$HOME/src/github.com/edwinvautier/go-gadgeto`
 
 By doing all this setup,go can easily find my packages and download them from github / gitlab... if needed
 
