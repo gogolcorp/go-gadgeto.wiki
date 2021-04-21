@@ -3,9 +3,9 @@
 To create a go-project, you can run the following command :
 
 ```sh
-go-cli create the fantastic app
+go-gadgeto create the fantastic app
 # or
-go-cli create
+go-gadgeto create
 ```
 
 The app name is optionnal and will be prompted in the next step if empty.
